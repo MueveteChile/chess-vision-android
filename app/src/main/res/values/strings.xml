@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Chess Vision</string>
+    <string name="hint_api_token">Lichess API token</string>
+    <string name="btn_calibrate">Calibrate Board</string>
+    <string name="btn_start">Start Game</string>
+    <string name="btn_stop">Stop</string>
+    <string name="status_idle">Idle – connect camera and enter API token</string>
+    <string name="status_calibrating">Calibrating…</string>
+    <string name="status_waiting_game">Waiting for game…</string>
+    <string name="status_opponents_turn">Opponent\'s turn</string>
+    <string name="status_my_turn">My turn – watching board…</string>
+    <string name="status_move_detected">Move detected!</string>
+    <string name="label_last_move">Last move:</string>
+    <string name="label_none">—</string>
+    <string name="channel_name">Chess Vision</string>
+    <string name="channel_description">Chess move detection service</string>
+    <string name="notif_title">Chess Vision active</string>
+    <string name="notif_text">Watching for moves…</string>
+    <string name="tap_corners_instruction">Tap the 4 corners of the board (top-left, top-right, bottom-right, bottom-left)</string>
+    <string name="calibration_success">Board calibrated successfully</string>
+    <string name="calibration_failed">Calibration failed – please try manual tap mode</string>
+    <string name="camera_permission_required">USB permission required for camera</string>
+    <string name="no_camera">No UVC camera detected</string>
+    <string name="token_missing">Please enter a Lichess API token</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <color name="colorPrimary">#1B5E20</color>
+    <color name="colorPrimaryDark">#003300</color>
+    <color name="colorAccent">#8BC34A</color>
+    <color name="colorBackground">#121212</color>
+    <color name="colorSurface">#1E1E1E</color>
+    <color name="colorOnSurface">#FFFFFF</color>
+    <color name="colorStatusOk">#4CAF50</color>
+    <color name="colorStatusWarn">#FF9800</color>
+    <color name="colorStatusError">#F44336</color>
+    <color name="colorMoveHighlight">#FFD700</color>
+</resources>
