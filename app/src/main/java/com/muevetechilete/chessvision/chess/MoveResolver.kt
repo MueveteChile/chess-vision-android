@@ -284,7 +284,7 @@ class MoveResolver {
 
         val candidates = mutableListOf<Move>()
         for (move in legal) {
-            if (movMatchesDiff(state, move, becameEmpty, becameOccupied)) {
+            if (moveMatchesDiff(state, move, becameEmpty, becameOccupied)) {
                 candidates.add(move)
             }
         }
@@ -309,7 +309,7 @@ class MoveResolver {
     // Move diff matching
     // ---------------------------------------------------------------------------
 
-    private fun movMatchesDiff(
+    private fun moveMatchesDiff(
         state: BoardState,
         move: Move,
         becameEmpty: List<Int>,
